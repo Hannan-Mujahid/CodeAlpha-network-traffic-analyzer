@@ -25,7 +25,7 @@ Install required library:
 
 pip install scapy
 
-Usage
+**Usage**
 Network raw socket sniffing requires Root/Administrator permissions.
 Run the script with sudo:   sudo python3 network_sniffer.py
 
