@@ -25,23 +25,14 @@ Install required library:
 
 pip install scapy
 
-Usage
+**Usage**
 Network raw socket sniffing requires Root/Administrator permissions.
 Run the script with sudo:   sudo python3 network_sniffer.py
 
 
-Output Preview
-==================================================
- [!] NEW PACKET DETECTED
- [+] Source IP      : 192.168.1.5
- [+] Destination IP : 142.250.190.46
- [+] Protocol       : TCP
- [+] Data Size      : 120 bytes
- [+] Payload Sample : b'GET / HTTP/1.1\r\nHost: www.google...'
-==================================================
-
 👤 Author
 Muhammad Hannan Mujahid
 
-Tryhackme: https://tryhackme.com/p/NightFog
+**Tryhackme:**
+https://tryhackme.com/p/NightFog
 
